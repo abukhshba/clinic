@@ -1,0 +1,58 @@
+<?php
+
+return [
+    'model' => 'حمل',
+    'plural' => 'الحمل',
+    'current' => 'الحمل الحالي',
+    'followup' => 'متابعة حمل',
+    'followups' => 'متابعات الحمل',
+    'no_followups' => 'لا توجد متابعات مسجلة بعد.',
+    'unknown' => 'غير مسجل',
+    'kg' => 'كجم',
+    'gestational_age' => ':weeks أسبوع و:days يوم',
+    'group_title' => 'حمل (:status) — الولادة المتوقعة :edd',
+    'edd_helper' => 'يُحسب من تاريخ آخر دورة شهرية (+280 يومًا). عدّله إذا أعطى السونار تاريخًا مختلفًا.',
+    'start_date_helper' => 'اختياري، مثل تاريخ تأكيد الحمل.',
+    'fields' => [
+        'last_menstrual_period' => 'تاريخ آخر دورة شهرية',
+        'pregnancy_start_date' => 'تاريخ بداية الحمل',
+        'expected_delivery_date' => 'تاريخ الولادة المتوقع',
+        'status' => 'الحالة',
+        'notes' => 'ملاحظات',
+        'doctor' => 'الطبيب',
+    ],
+    'followup_fields' => [
+        'followup_date' => 'التاريخ',
+        'blood_pressure' => 'ضغط الدم',
+        'weight' => 'الوزن',
+        'symptoms' => 'الأعراض',
+        'notes' => 'ملاحظات',
+    ],
+    'statuses' => [
+        'ongoing' => 'جارٍ',
+        'completed' => 'مكتمل',
+        'cancelled' => 'ملغى',
+    ],
+    'actions' => [
+        'start' => 'بدء حمل جديد',
+        'add_followup' => 'إضافة متابعة حمل',
+        'close' => 'إغلاق الحمل',
+        'view_followups' => 'فتح',
+    ],
+    'notifications' => [
+        'started' => 'تم بدء الحمل',
+        'followup_added' => 'تم حفظ المتابعة',
+        'closed' => 'تم إغلاق الحمل',
+    ],
+    'errors' => [
+        'already_ongoing' => 'لدى هذه المريضة حمل جارٍ بالفعل. أغلقه قبل بدء حمل جديد.',
+        'not_applicable' => 'لا يمكن إضافة سجلات حمل لهذا المريض.',
+        'lmp_or_edd' => 'أدخل تاريخ آخر دورة شهرية أو تاريخ الولادة المتوقع.',
+        'not_ongoing' => 'هذا الحمل لم يعد جاريًا.',
+        'invalid_status' => 'اختر مكتمل أو ملغى.',
+        'visit_of_other_patient' => 'هذه الزيارة تخص مريضًا آخر.',
+        'visit_not_in_progress' => 'تُسجل المتابعات أثناء زيارة جارية.',
+        'followup_exists' => 'تم تسجيل متابعة لهذا الحمل في هذه الزيارة بالفعل. عدّلها بدلًا من ذلك.',
+        'blood_pressure_format' => 'أدخل ضغط الدم بالشكل انقباضي/انبساطي، مثل 120/80.',
+    ],
+];

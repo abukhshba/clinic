@@ -1,0 +1,58 @@
+<?php
+
+return [
+    'model' => 'pregnancy',
+    'plural' => 'Pregnancies',
+    'current' => 'Current pregnancy',
+    'followup' => 'pregnancy follow-up',
+    'followups' => 'Pregnancy follow-ups',
+    'no_followups' => 'No follow-ups recorded yet.',
+    'unknown' => 'Not recorded',
+    'kg' => 'kg',
+    'gestational_age' => ':weeks weeks :days days',
+    'group_title' => 'Pregnancy (:status) — due :edd',
+    'edd_helper' => 'Calculated from the last menstrual period (LMP + 280 days). Change it if an ultrasound gives a different date.',
+    'start_date_helper' => 'Optional, e.g. the date the pregnancy was confirmed.',
+    'fields' => [
+        'last_menstrual_period' => 'Last menstrual period (LMP)',
+        'pregnancy_start_date' => 'Pregnancy start date',
+        'expected_delivery_date' => 'Expected delivery date (EDD)',
+        'status' => 'Status',
+        'notes' => 'Notes',
+        'doctor' => 'Doctor',
+    ],
+    'followup_fields' => [
+        'followup_date' => 'Date',
+        'blood_pressure' => 'Blood pressure',
+        'weight' => 'Weight',
+        'symptoms' => 'Symptoms',
+        'notes' => 'Notes',
+    ],
+    'statuses' => [
+        'ongoing' => 'Ongoing',
+        'completed' => 'Completed',
+        'cancelled' => 'Cancelled',
+    ],
+    'actions' => [
+        'start' => 'Start new pregnancy',
+        'add_followup' => 'Add pregnancy follow-up',
+        'close' => 'Close pregnancy',
+        'view_followups' => 'Open',
+    ],
+    'notifications' => [
+        'started' => 'Pregnancy started',
+        'followup_added' => 'Follow-up saved',
+        'closed' => 'Pregnancy closed',
+    ],
+    'errors' => [
+        'already_ongoing' => 'This patient already has an ongoing pregnancy. Close it before starting a new one.',
+        'not_applicable' => 'Pregnancy records cannot be added for this patient.',
+        'lmp_or_edd' => 'Enter the last menstrual period or the expected delivery date.',
+        'not_ongoing' => 'This pregnancy is no longer ongoing.',
+        'invalid_status' => 'Choose completed or cancelled.',
+        'visit_of_other_patient' => 'This visit belongs to another patient.',
+        'visit_not_in_progress' => 'Follow-ups are recorded during a visit that is still in progress.',
+        'followup_exists' => 'A follow-up was already recorded for this pregnancy during this visit. Edit it instead.',
+        'blood_pressure_format' => 'Enter the blood pressure as systolic/diastolic, e.g. 120/80.',
+    ],
+];
